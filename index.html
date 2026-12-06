@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EvnQ | Digital Invitations</title>
+<meta name="description" content="Personalized digital invitation websites for weddings, engagements and birthdays.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="#top"><img src="images/logo.jpg" alt="EvnQ" width="44" height="44"><span>EvnQ</span></a>
+  <button class="burger" id="burger" aria-label="Menu" data-i18n-aria="menu"><i></i><i></i><i></i></button>
+  <nav class="links" id="links">
+    <a href="#top" data-i18n="home"></a><a href="#about" data-i18n="about"></a><a href="#models" data-i18n="designs"></a><a href="#notes" data-i18n="notes"></a>
+    <button class="lang" id="lang" type="button"></button>
+    <a class="btn btn-sm" href="#models" data-i18n="explore"></a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1 data-i18n="heroTitle"></h1>
+    <p data-i18n="heroText"></p>
+    <div class="actions"><a class="btn" href="#models" data-i18n="explore"></a><a class="btn btn-ghost" href="#about" data-i18n="discover"></a></div>
+  </div>
+  <div class="hero-art"><img src="images/logo.jpg" alt="EvnQ logo" width="420" height="420"></div>
+</section>
+
+<section class="sec" id="about">
+  <div class="about">
+    <h2 data-i18n="aboutTitle"></h2>
+    <div class="about-copy"><p class="lead" data-i18n="about1"></p><p data-i18n="about2"></p><p data-i18n="about3"></p></div>
+  </div>
+  <div class="features">
+    <article><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg><h3 data-i18n="f1t"></h3><p data-i18n="f1d"></p></article>
+    <article><svg viewBox="0 0 24 24"><path d="M5 3l14 8-6 2-2 6z"/></svg><h3 data-i18n="f2t"></h3><p data-i18n="f2d"></p></article>
+    <article><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 11l7.4-4M8.3 13l7.4 4"/></svg><h3 data-i18n="f3t"></h3><p data-i18n="f3d"></p></article>
+  </div>
+</section>
+
+<section class="sec alt" id="models">
+  <div class="head"><h2 data-i18n="modelsTitle"></h2><p data-i18n="modelsSub"></p></div>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="sec" id="notes">
+  <div class="head"><h2 data-i18n="notesTitle"></h2></div>
+  <div class="notes" id="notesList"></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div><img src="images/logo.jpg" alt="EvnQ" width="64" height="64"><p class="fl" data-i18n="brandLine"></p><p data-i18n="footText"></p></div>
+  <div><h4 data-i18n="links"></h4><a href="#about" data-i18n="about"></a><a href="#models" data-i18n="designs"></a><a href="#notes" data-i18n="notes"></a></div>
+  <div><h4 data-i18n="contact"></h4><a id="fIg" target="_blank" rel="noopener">Instagram</a><a id="fMail"></a></div>
+  <p class="copy" data-i18n="rights"></p>
+</footer>
+
+<dialog id="detail"></dialog>
+<dialog id="orderDlg"></dialog>
+
+<script src="js/data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
