@@ -107,6 +107,21 @@ const MODELS = [
     featured: false
   },
 
+      /*- - - - - - -  - - -  - - -  - - -  - - -  - - -  christmas  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - - */
+
+  {
+    id: "christmas-001",
+    name: { en: "For your lover", ar: "لحبيبك " },
+    category: "christmas",
+    description: { en: "A website for your lover for Christmas.", ar: "موقع إلكتروني  لحبيبك في الكريسماس" },
+    purpose: { en: "A website for your significant other, featuring holiday greetings, gift ideas, a space to share your monthly memories, and other details—perfect for the Christmas season.", ar: "موقع لحبيبك يعرض معايدة وهدية رسائل ومشاركة ذكرياتك في كل شهر وتفاصيل اخرى بمناسبة الكرسمس" },
+    price: "4$",
+    duration: { en: "1 Day", ar: "يوم" },
+    image: "images/christmas01.png",
+    previewUrl: "https://evn1-dec-1.vercel.app/",
+    featured: false
+  },
+
   /*- - - - - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - - */
 
 ];
