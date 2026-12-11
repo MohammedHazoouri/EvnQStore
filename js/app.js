@@ -6,7 +6,7 @@ const t=k=>(T[lang][k]??T.en[k]??k);
 const L=(o)=>o?(typeof o==='string'?o:(o[lang]||o.en||'')):'';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /*- - - - - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - - */
-const CATS=['wedding','Gradution','birthday','Love','christmas','other'];
+const CATS=['wedding','Gradution','birthday','Love','christmas','11/11','other'];
 /*- - - - - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - - */
 const catOf=m=>CATS.includes(m.category)?m.category:'other';
 const IC={
