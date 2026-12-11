@@ -135,6 +135,47 @@ const MODELS = [
     featured: false
   },
 
+/*- - - - - - -  - - -  - - -  - - -  - - -  - - -  11/11  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - - */
+
+  {
+    id: "11/11-001",
+    name: { en: "For your lover", ar: "لحبيبك " },
+    category: "11/11",
+    description: { en: "A website for your lover for Christmas.", ar: "موقع إلكتروني  لحبيبك في الكريسماس" },
+    purpose: { en: "A website for your significant other, featuring holiday greetings, gift ideas, a space to share your monthly memories, and other details—perfect for the Christmas season.", ar: "موقع لحبيبك يعرض معايدة وهدية رسائل ومشاركة ذكرياتك في كل شهر وتفاصيل اخرى بمناسبة الكرسمس" },
+    price: "4$",
+    duration: { en: "1 Day", ar: "يوم" },
+    image: "images/11-11_01.png",
+    previewUrl: "https://evnq1l11.vercel.app/",
+    featured: false
+  },
+
+  {
+    id: "11/11-002",
+    name: { en: "For your lover", ar: "لحبيبك " },
+    category: "11/11",
+    description: { en: "A website for your lover for Christmas.", ar: "موقع إلكتروني  لحبيبك في الكريسماس" },
+    purpose: { en: "A website for your significant other, featuring holiday greetings, gift ideas, a space to share your monthly memories, and other details—perfect for the Christmas season.", ar: "موقع لحبيبك يعرض معايدة وهدية رسائل ومشاركة ذكرياتك في كل شهر وتفاصيل اخرى بمناسبة الكرسمس" },
+    price: "4$",
+    duration: { en: "1 Day", ar: "يوم" },
+    image: "images/11-11_02.png",
+    previewUrl: "https://evnq2l11.vercel.app/",
+    featured: false
+  },
+
+  {
+    id: "11/11-003",
+    name: { en: "For your lover", ar: "لحبيبك " },
+    category: "11/11",
+    description: { en: "A website for your lover for Christmas.", ar: "موقع إلكتروني  لحبيبك في الكريسماس" },
+    purpose: { en: "A website for your significant other, featuring holiday greetings, gift ideas, a space to share your monthly memories, and other details—perfect for the Christmas season.", ar: "موقع لحبيبك يعرض معايدة وهدية رسائل ومشاركة ذكرياتك في كل شهر وتفاصيل اخرى بمناسبة الكرسمس" },
+    price: "4$",
+    duration: { en: "1 Day", ar: "يوم" },
+    image: "images//11-11_03.png",
+    previewUrl: "https://evnq3l11.vercel.app/",
+    featured: false
+  }, 
+
   /*- - - - - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - -  - - - */
 
 ];
